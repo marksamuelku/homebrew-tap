@@ -1,6 +1,6 @@
 cask "slashie-spike" do
-  version "0.0.1"
-  sha256 "1d884c2891d583a765e435735972c8894cf2a13452ed0655d7cd664d5d7013ed"
+  version "0.0.2"
+  sha256 "d3b99011226b16a01a41d92af334c7082ece388205c63abb467638dd57d99ecc"
 
   url "https://github.com/marksamuelku/homebrew-tap/releases/download/spike/SlashieSpike-#{version}.zip"
   name "SlashieSpike"
