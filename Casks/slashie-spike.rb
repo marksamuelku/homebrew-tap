@@ -8,4 +8,9 @@ cask "slashie-spike" do
   homepage "https://github.com/marksamuelku/slashie"
 
   app "SlashieSpike.app"
+
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/SlashieSpike.app"],
+                          writable_paths: ["SlashieSpike.app"], writable_base: :appdir
+  end
 end
