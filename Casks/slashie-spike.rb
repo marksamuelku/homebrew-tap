@@ -9,4 +9,7 @@ cask "slashie-spike" do
 
   app "SlashieSpike.app"
 
+  postflight do
+    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/SlashieSpike.app"]
+  end
 end
