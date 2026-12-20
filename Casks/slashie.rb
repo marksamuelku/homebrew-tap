@@ -1,8 +1,8 @@
 # Written by marksamuelku/slashie's release workflow on every release, from .github/slashie.rb
 # there: an edit made here is overwritten. The workflow fills in version and sha256.
 cask "slashie" do
-  version "0.1.2"
-  sha256 "becfb5b0ddcb3a5f1449610b489bb9d93db97226cf34ab6203d2620b95ce2870"
+  version "0.1.3"
+  sha256 "ff1c643ba92bc8f9416c0f7ee0d9224aa03559a59c7d56aa6990363f0fcca8e0"
 
   url "https://github.com/marksamuelku/slashie/releases/download/v#{version}/Slashie-#{version}.zip"
   name "Slashie"
