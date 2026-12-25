@@ -1,8 +1,8 @@
 # Written by marksamuelku/keetra's release workflow on every release, from .github/keetra.rb
 # there: an edit made here is overwritten. The workflow fills in version and sha256.
 cask "keetra" do
-  version "0.1.5"
-  sha256 "2e001667237892e696f5e873256d325069fed1bedcca5a2574f182e1cefef78f"
+  version "0.1.6"
+  sha256 "10f493dfce09312ea8f09d77392757c67bfa7753b3e4f093c3de10d966ff2cf5"
 
   url "https://github.com/marksamuelku/keetra/releases/download/v#{version}/Keetra-#{version}.zip"
   name "Keetra"
